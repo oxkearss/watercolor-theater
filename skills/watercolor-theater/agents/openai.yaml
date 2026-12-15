@@ -1,0 +1,4 @@
+interface:
+  display_name: "Watercolor Theater · 水彩小剧场"
+  short_description: "用自己的照片或一句设定创建水彩角色，画白底教程、生活喜剧和连续分镜"
+  default_prompt: "用 $watercolor-theater 帮我创建自己的水彩角色，先做单人候选图，等我确认再画故事。"

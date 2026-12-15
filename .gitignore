@@ -1,0 +1,16 @@
+# Local drafts and references stay outside the published skill.
+.DS_Store
+Thumbs.db
+.env
+.env.*
+private/
+drafts/
+characters/
+outputs/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.zip
+!examples/postcard.png
