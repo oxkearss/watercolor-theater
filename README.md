@@ -60,6 +60,15 @@
 先画一张有童趣的全身候选，等我确认脸和比例，再做整套。
 ```
 
+| 四季穿搭与多发型母版 | 六种喜剧表情母版 |
+| :---: | :---: |
+| ![KEARS 四季穿搭与多发型设定](docs/gallery/outfits.jpg) | ![KEARS 六种喜剧表情设定](docs/gallery/expressions.jpg) |
+
+<p align="center">
+  <img src="docs/gallery/animals.jpg" width="820" alt="12 萌物水彩动物搭档家族">
+  <br><sub>水彩动物搭档家族示例：按剧情动作选角配合，给小剧场加戏</sub>
+</p>
+
 | 你会拿到什么 | 下一次怎么用 |
 | --- | --- |
 | 单人全身图和角色卡 | 固定脸型、发型和体态，换衣服也认得出 |
@@ -79,10 +88,14 @@
 读者需要照着点的按钮保留原截图。
 ```
 
+| 白底教程拆解插图示例 | 白底多角色喜剧小剧场示例 |
+| :---: | :---: |
+| ![白底教程插图：聚焦关键细节与防错提醒](docs/gallery/article-demo-1.jpg) | ![白底喜剧小剧场：多角色动作演活一个故事](docs/gallery/article-demo-2.jpg) |
+
 [看三个完整示例和常见修正方法](skills/watercolor-theater/references/scenes.md)
 
 ## 作品与许可
 
 - 技能指令、模板和说明文字采用 [MIT 许可](LICENSE)。欢迎修改和分享，请保留许可声明。
-- 本页的四张 KEARS 作品仅作效果展示，单独存放于 [docs/gallery](docs/gallery/README.md)，不属于 MIT 授权的技能素材。这些作品不会进入安装后的技能目录。
+- 本页展示的 KEARS 作品仅作效果示例，单独存放于 [docs/gallery](docs/gallery/README.md)，不属于 MIT 授权的技能素材。这些作品不会进入安装后的技能目录。
 - 请使用自己有权使用的图片。不要把私人照片提交到仓库。技能不包含上传或存档脚本，在线绘图工具仍可能接收你附上的图片。
