@@ -14,3 +14,7 @@ outputs/
 *.heic
 *.zip
 !examples/postcard.png
+
+!docs/
+!docs/gallery/
+!docs/gallery/*.jpg
